@@ -5766,6 +5766,14 @@
         "no_provider_selected": "Παρακαλώ επιλέξτε πάροχο αναζήτησης πριν τον έλεγχο",
         "overwrite": "Αντικατάσταση αναζήτησης παρόχου",
         "overwrite_tooltip": "Εξαναγκάζει τη χρήση του παρόχου αναζήτησης αντί για μοντέλο μεγάλης γλώσσας για αναζήτηση",
+        "querit": {
+          "version": {
+            "abroad": "[to be translated]:Abroad",
+            "all": "[to be translated]:All",
+            "domestic": "[to be translated]:Domestic",
+            "label": "[to be translated]:Version"
+          }
+        },
         "search_max_result": {
           "label": "Αριθμός αποτελεσμάτων αναζήτησης",
           "tooltip": "Σε περίπτωση που δεν είναι ενεργοποιημένη η συμπίεση αποτελεσμάτων αναζήτησης, μεγάλος αριθμός μπορεί να καταναλώσει πολλά tokens"

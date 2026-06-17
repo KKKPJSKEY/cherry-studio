@@ -11,6 +11,7 @@ interface QueritSearchParams {
   filters?: {
     sites?: { exclude: string[] }
     timeRange?: { date: string }
+    complianceScene?: 'domestic' | 'all'
   }
 }
 
@@ -72,11 +73,16 @@ export default class QueritProvider extends BaseWebSearchProvider {
       if (websearch.searchWithTime) {
         filters.timeRange = { date: 'd1' }
       }
+      if (this.provider.contentScene === 'domestic' || this.provider.contentScene === 'all') {
+        filters.complianceScene = this.provider.contentScene
+      }
       if (Object.keys(filters).length > 0) {
         params.filters = filters
       }
 
       const requestUrl = `${this.apiHost}/v1/search`
+
+      logger.info('Querit request', { url: requestUrl, body: params })
 
       const response = await fetch(requestUrl, {
         method: 'POST',
@@ -89,10 +95,18 @@ export default class QueritProvider extends BaseWebSearchProvider {
       })
 
       if (!response.ok) {
+        const errorText = await response.text().catch(() => '')
+        logger.info('Querit response (error)', {
+          status: response.status,
+          statusText: response.statusText,
+          body: errorText
+        })
         throw new Error(`Querit search failed: ${response.status} ${response.statusText}`)
       }
 
       const resp: QueritSearchResponse = await response.json()
+
+      logger.info('Querit response', { status: response.status, body: resp })
 
       if (resp.error_code !== 200) {
         throw new Error(`Querit search failed: ${resp.error_msg}`)

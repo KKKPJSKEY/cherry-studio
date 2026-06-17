@@ -5766,6 +5766,14 @@
         "no_provider_selected": "請選擇搜尋供應商後再檢查",
         "overwrite": "覆蓋搜尋服務",
         "overwrite_tooltip": "強制使用搜尋服務而不是 LLM",
+        "querit": {
+          "version": {
+            "abroad": "國外",
+            "all": "全部",
+            "domestic": "國內",
+            "label": "版本"
+          }
+        },
         "search_max_result": {
           "label": "搜尋結果個數",
           "tooltip": "未開啟搜尋結果壓縮的情況下，數量過大可能會消耗過多 tokens"

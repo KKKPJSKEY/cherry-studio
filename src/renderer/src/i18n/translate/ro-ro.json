@@ -5766,6 +5766,14 @@
         "no_provider_selected": "Te rugăm să selectezi un furnizor de servicii de căutare înainte de a verifica.",
         "overwrite": "Suprascrie serviciul de căutare",
         "overwrite_tooltip": "Forțează utilizarea serviciului de căutare în loc de LLM",
+        "querit": {
+          "version": {
+            "abroad": "[to be translated]:Abroad",
+            "all": "[to be translated]:All",
+            "domestic": "[to be translated]:Domestic",
+            "label": "[to be translated]:Version"
+          }
+        },
         "search_max_result": {
           "label": "Număr de rezultate căutare",
           "tooltip": "Când compresia rezultatelor căutării este dezactivată, numărul de rezultate poate fi prea mare, ceea ce poate duce la tokeni insuficienți"

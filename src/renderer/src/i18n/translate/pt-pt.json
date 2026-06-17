@@ -5766,6 +5766,14 @@
         "no_provider_selected": "Por favor, selecione um provedor de pesquisa antes de verificar",
         "overwrite": "Substituir busca do provedor",
         "overwrite_tooltip": "Força o uso do provedor de pesquisa em vez do modelo de linguagem grande",
+        "querit": {
+          "version": {
+            "abroad": "[to be translated]:Abroad",
+            "all": "[to be translated]:All",
+            "domestic": "[to be translated]:Domestic",
+            "label": "[to be translated]:Version"
+          }
+        },
         "search_max_result": {
           "label": "Número de resultados de pesquisa",
           "tooltip": "Quando a compactação de resultados não está ativada, um número elevado pode consumir muitos tokens"

@@ -737,6 +737,7 @@ export type WebSearchProvider = {
   allowedTools?: string[]
   parentSpanId?: string
   modelName?: string
+  contentScene?: 'abroad' | 'domestic' | 'all'
 }
 
 export type WebSearchProviderResult = {

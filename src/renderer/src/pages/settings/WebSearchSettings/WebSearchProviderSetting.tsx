@@ -17,7 +17,7 @@ import { useDefaultWebSearchProvider, useWebSearchProvider } from '@renderer/hoo
 import WebSearchService from '@renderer/services/WebSearchService'
 import type { WebSearchProviderId } from '@renderer/types'
 import { formatApiKeys, hasObjectKey } from '@renderer/utils'
-import { Button, Divider, Flex, Form, Input, Space, Tooltip } from 'antd'
+import { Button, Divider, Flex, Form, Input, Select, Space, Tooltip } from 'antd'
 import Link from 'antd/es/typography/Link'
 import { Info, List } from 'lucide-react'
 import type { FC } from 'react'
@@ -292,6 +292,23 @@ const WebSearchProviderSetting: FC<Props> = ({ providerId }) => {
               onBlur={onUpdateApiHost}
             />
           </Flex>
+        </>
+      )}
+      {!isLocalProvider && provider.id === 'querit' && (
+        <>
+          <SettingSubtitle style={{ marginTop: 5, marginBottom: 10 }}>
+            {t('settings.tool.websearch.querit.version.label')}
+          </SettingSubtitle>
+          <Select
+            style={{ width: '100%' }}
+            value={provider.contentScene ?? 'abroad'}
+            onChange={(value: 'abroad' | 'domestic' | 'all') => updateProvider({ contentScene: value })}
+            options={[
+              { value: 'abroad', label: t('settings.tool.websearch.querit.version.abroad') },
+              { value: 'domestic', label: t('settings.tool.websearch.querit.version.domestic') },
+              { value: 'all', label: t('settings.tool.websearch.querit.version.all') }
+            ]}
+          />
         </>
       )}
       {!isLocalProvider && hasObjectKey(provider, 'basicAuthUsername') && (

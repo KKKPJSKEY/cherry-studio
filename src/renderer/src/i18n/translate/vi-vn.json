@@ -5766,6 +5766,14 @@
         "no_provider_selected": "Vui lòng chọn nhà cung cấp dịch vụ tìm kiếm trước khi kiểm tra.",
         "overwrite": "Ghi đè dịch vụ tìm kiếm",
         "overwrite_tooltip": "Buộc sử dụng dịch vụ tìm kiếm thay vì mô hình ngôn ngữ lớn",
+        "querit": {
+          "version": {
+            "abroad": "[to be translated]:Abroad",
+            "all": "[to be translated]:All",
+            "domestic": "[to be translated]:Domestic",
+            "label": "[to be translated]:Version"
+          }
+        },
         "search_max_result": {
           "label": "Số kết quả tìm kiếm",
           "tooltip": "Khi tính năng nén kết quả tìm kiếm bị tắt, số lượng kết quả có thể quá lớn, dẫn đến không đủ token"

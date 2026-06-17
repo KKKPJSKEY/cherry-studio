@@ -5766,6 +5766,14 @@
         "no_provider_selected": "Veuillez sélectionner un fournisseur de recherche avant de vérifier",
         "overwrite": "Remplacer la recherche du fournisseur",
         "overwrite_tooltip": "Forcer l'utilisation du fournisseur de recherche au lieu du grand modèle linguistique",
+        "querit": {
+          "version": {
+            "abroad": "[to be translated]:Abroad",
+            "all": "[to be translated]:All",
+            "domestic": "[to be translated]:Domestic",
+            "label": "[to be translated]:Version"
+          }
+        },
         "search_max_result": {
           "label": "Nombre de résultats de recherche",
           "tooltip": "En l'absence de compression des résultats, un nombre trop élevé peut consommer trop de tokens"

@@ -5766,6 +5766,14 @@
         "no_provider_selected": "Please select a search service provider before checking.",
         "overwrite": "Override search service",
         "overwrite_tooltip": "Force use search service instead of LLM",
+        "querit": {
+          "version": {
+            "abroad": "Abroad",
+            "all": "All",
+            "domestic": "Domestic",
+            "label": "Version"
+          }
+        },
         "search_max_result": {
           "label": "Number of search results",
           "tooltip": "When search result compression is disabled, the number of results may be too large, which may lead to insufficient tokens"
